@@ -30,6 +30,13 @@ pipeline {
                 bat "dotnet publish --no-restore --configuration Release --output=.\\publish"
             }
         }
+        stage("Deployment") {
+            bat "
+                    if exist "C:\\inetpub\\wwwroot\\coreapis" rmdir /q /s "C:\\inetpub\\wwwroot\\coreapis" 
+                    mkdir "C:\\inetpub\\wwwroot\\coreapis"
+                "
+            bat "C:\\Windows\\System32\\xcopy.exe /E /Y /I publish\\* C:\\inetpub\\wwwroot\\coreapis\\"    
+        }
 
     }
 }
