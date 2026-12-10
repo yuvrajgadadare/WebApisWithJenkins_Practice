@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "IZbt635Vc2A=",
+  "success": true,
+  "projectFilePath": "E:\\Dot Net Projects\\CSharp\\WebApisWithJenkins_Practice\\WebApisWithJenkins_Practice\\WebApisWithJenkins_Practice.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\CIIT\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.16\\microsoft.aspnetcore.openapi.10.0.16.nupkg.sha512",
+    "C:\\Users\\CIIT\\.nuget\\packages\\microsoft.openapi\\2.13.0\\microsoft.openapi.2.13.0.nupkg.sha512",
+    "C:\\Users\\CIIT\\.nuget\\packages\\scalar.aspnetcore\\3.5.0\\scalar.aspnetcore.3.5.0.nupkg.sha512"
+  ],
+  "logs": []
+}
