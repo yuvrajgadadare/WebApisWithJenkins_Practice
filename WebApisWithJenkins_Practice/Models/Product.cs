@@ -6,6 +6,6 @@
         public string ProductName { get; set; }
         public float Rate { get; set; }
         public float Gst{ get; set; }
-        public int Quantity{ get; set; }
+        public int Quantity{ get; set; 
     }
 }
