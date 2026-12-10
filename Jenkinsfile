@@ -19,17 +19,17 @@ pipeline {
                 bat "dotnet build --configuration Release"
             }
         }
-        // stage("Test") {
-        //     steps {
-        //         // bat "dotnet test --no-restore --configuration Release"
-        //         echo "This is Testing Stage. Now it is skipped."
-        //     }
-        // }
-        // stage("Publish") {
-        //     steps {
-        //         bat "dotnet publish --no-restore --configuration Release --output=.\\publish"
-        //     }
-        // }
+        stage("Test") {
+            steps {
+                // bat "dotnet test --no-restore --configuration Release"
+                echo "This is Testing Stage. Now it is skipped."
+            }
+        }
+        stage("Publish") {
+            steps {
+                bat "dotnet publish --no-restore --configuration Release --output=.\\publish"
+            }
+        }
 
     }
 }
