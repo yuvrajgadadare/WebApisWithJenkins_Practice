@@ -26,6 +26,12 @@ namespace WebApisWithJenkins_Practice.Controllers
         {
             return lst.FirstOrDefault(e=>e.ProductId.Equals(id));
         }
+        [HttpPost("add-product")]
+        public IActionResult AddProduct(Product p)
+        {
+            lst.Add(p);
+            return Ok(new { response = "Product added successfully" });
+        }
 
     }
 }
